@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Customer Churn Prediction & Dashboard
 
 A beginner-friendly customer churn analysis and prediction project using Python, Pandas, Scikit-learn, Plotly and Streamlit.
