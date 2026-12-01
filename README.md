@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Churn Prediction & Dashboard
 
 A beginner-friendly customer churn analysis and prediction project using Python, Pandas, Scikit-learn, Plotly and Streamlit.
@@ -73,3 +74,6 @@ Open the local URL printed in the terminal, usually `http://localhost:8501`.
 - Logistic Regression estimates churn probability from patterns in the supplied dataset; it does not prove why a customer will leave.
 - The dataset does not include transaction-level sales records.
 - Predictions are estimates and should not be treated as guaranteed outcomes.
+=======
+# Customer_Churn_Prediction
+>>>>>>> 079650814306470ac116c709f81bbbf181c255bf
