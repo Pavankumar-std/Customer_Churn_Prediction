@@ -1,0 +1,18 @@
+CUSTOMER CHURN PROJECT - QUICK CHECKLIST
+
+1. Extract ZIP.
+2. Open the extracted folder in VS Code.
+3. Open Terminal -> New Terminal.
+4. Run:
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+   python -m streamlit run app.py
+5. Check all three tabs: Dashboard & EDA, Model Performance, Predict Customer Churn.
+6. Upload project files to GitHub (do not upload .venv).
+7. Deploy app.py using Streamlit Community Cloud.
+8. Submit GitHub repository link and live Streamlit app link.
+
+HONEST SCOPE:
+The supplied dataset has monthly and total customer charges, not separate transaction/product sales records.
+Describe the charts as customer billing / revenue-related analysis, not transaction sales analytics.
